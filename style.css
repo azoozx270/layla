@@ -1,0 +1,59 @@
+/* للتحكم بالخطوط والألوان الأساسية */
+body {
+    font-family: 'Tajawal', sans-serif; /* يمكنك تغيير الخط لأي خط كيوت تفضله */
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7); /* خلفية بلون وردي متدرج */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden; /* لمنع ظهور شريط التمرير إذا هرب الزر */
+    margin: 0;
+}
+
+/* الحاوية الرئيسية لتوسيط كل شيء */
+.container {
+    text-align: center;
+    background-color: white;
+    padding: 40px 60px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #d6336c; /* لون وردي غامق للسؤال */
+    margin-bottom: 30px;
+}
+
+.button-container {
+    display: flex;
+    gap: 20px; /* مسافة بين الزرين */
+    justify-content: center;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease; /* حركة ناعمة للزر */
+}
+
+/* زر "نعم" */
+#yes-btn {
+    background-color: #40c057; /* أخضر */
+}
+
+#yes-btn:hover {
+    transform: scale(1.1); /* يكبر قليلاً عند تمرير الماوس */
+    box-shadow: 0 5px 15px rgba(64, 192, 87, 0.4);
+}
+
+/* زر "لا" (الهارب) */
+#no-btn {
+    background-color: #f03e3e; /* أحمر */
+    /* سنستخدم الجافاسكريبت لتغيير مكانه، لذلك نجعله مطلقاً */
+}
